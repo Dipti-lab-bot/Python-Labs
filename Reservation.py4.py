@@ -249,3 +249,46 @@ if(
 
 else:
     print("Reservation Failed")
+
+#lab6:
+
+#Task1: Simulate Bookings Using While Loop
+
+
+total_seats = 5
+
+while total_seats>0:
+    print("Seat Booked Sucessfullly")
+    print("Reamaining Seats:",total_seats-1)
+    total_seats -= 1
+print("All Seats Are Filed ")
+
+#Task6:Use For Loop and Range() to Check Seat Numbers
+
+print("Available Seat Numbers:")
+
+for Seat in range(1,11):
+    print("Seat Number",Seat)
+
+#Task 3: Stop Booking When Seats Become Full
+
+total_seats = 5
+
+for booking in range(1,10):
+
+    if booking > total_seats:
+        print("No seats Available")
+        break
+
+    if booking ==3:
+        print("Checking Special Reservation")   #skip 3 again took next 4th itearation then it execute print statemnet 
+        continue
+    pass
+
+    print("seat",booking,"Booked Sucessfully")
+
+
+
+
+
+
