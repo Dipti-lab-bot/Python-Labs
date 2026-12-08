@@ -340,6 +340,20 @@ print("Coach Number:", coach)
 
 print("Ticket Number:", ticket_number)
 
+print("----Lab8-----")
+
+passengers=["Rahul Sharma","Priya Patel","Amit Verma"]
+
+print("passenger Reservation List:")
+print(passengers)
+
+print("\nFirst Passenger:",passengers[0])
+
+print("\nFirst Passenger:",passengers[1])
+
+print("\nFirst Passenger:",passengers[2])
+
+
 
 
 
