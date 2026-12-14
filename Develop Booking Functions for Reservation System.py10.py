@@ -1,0 +1,535 @@
+#Lab1
+#Task1
+#Create Variables
+from asyncio import Task
+
+
+train_name="Rajdhani Express"
+train_number=12951
+source_station="Mumbai"
+destination_station="Delhi"
+ticket_price=2450.75
+
+#Task2
+#Display it
+print("Welcome To Indian Railway Reservation System")
+print("Train_Name:",train_name)
+print("Train_Number:",train_number)
+print("Source_Station:",source_station)
+print("Ticket_Price:",ticket_price)
+
+#Identify its data types
+print(type(train_name))
+print(type(train_number))
+print(type(source_station))
+print(type(ticket_price))
+
+#create identifier & literal 
+Passenger_Name="Rahul Sharma"
+Seat_Number="B2-45"
+Is_Confirmed=True
+
+#Type _Casting 
+
+#Float to integer
+ticket_price_integer=int(ticket_price)
+print(type(ticket_price_integer))
+
+#integer data to string 
+train_number_string=str(train_number)
+print(type(train_number_string))
+
+
+#Task5:-
+
+# #Railway Reservation output System
+
+#Passenger Information
+passenger_name="Rahul Sharma"
+
+#Ticket_confirmation_status
+#confirmation_status=True
+
+
+#Task6:-
+Passenger_Name="Rahul Sharma"
+Seat_Number="B2-45"
+confirmation_status="Confirmed"
+
+#Display Ticket
+print("------Railway Ticket-----")
+print("passenger Name:",Passenger_Name)
+print("Seat_Number:",Seat_Number)
+print("Ticket Status:",confirmation_status)
+print("--------------------------")
+
+# Lab 2
+#Task1:Store Passenger Details
+passenger_name="Rahul Sharma" 
+passenger_age=28
+gender="male"
+mobile_number=9876543210
+
+#Display Passenger Details using print()
+print("Passenger Name:",passenger_name)
+print("Passenger age:",passenger_age)
+print("Gnder:",gender)
+print("Mobile Number:",9876543210)
+
+#Task2:Store ticket price & Seat Number
+
+train_name =  "Rajdhani Express"
+seat_number =  "B2-45"
+ticket_price = 2450
+journey_date = "25-May-2026"
+
+#Display TIcket
+
+print("Train_Name:",train_name)
+print("Seat_Number:",seat_number)
+print("Ticket_Price:",ticket_price)
+print("Journey_Date:",journey_date)
+
+#Task3:perform Ticket Fare Calculations
+
+number_of_passenger = 3
+ticket_price = 2450
+
+Total_Fare=number_of_passenger*ticket_price
+print("Total_Fare:",Total_Fare)
+
+#Task4:Calculate GST on Ticket Fare 
+
+gst_percentage=5
+gst_amount=(Total_Fare*gst_percentage)/100
+print("Gst_Amount:",gst_amount)
+
+Total_Payable_Amount=Total_Fare + gst_amount
+print("Total_Amount:",Total_Payable_Amount)
+
+#Task 5 
+
+#Display Complete Railway Ticket Info
+
+print("---Indian Railway Ticket---")
+print("Passenger Name:",passenger_name)
+print("Train_Name:",train_name)
+print("Seat_Number:",seat_number)
+print("Journey_Date:",journey_date)
+print("Passengers:",number_of_passenger)
+print("Ticket_Fare:",Total_Fare)
+print("Gst_Amount:",gst_amount)
+print("Total_Amount:",Total_Payable_Amount)
+print("------------------")
+
+#Lab4
+#Task1:Build Basic Ticket Checker 
+passenger_name="Rahul Sharma"
+ticket_status="Confirmed"
+
+if ticket_status=="Confirmed":
+    print("Ticket is Confirmed")
+
+#Task2 : if else ticket for verification Apply
+
+Waiting_List=3
+
+if(Waiting_List==0):
+    print("Ticket Is Confirmed")
+else:
+    print("Ticket is in waiting list")
+
+#Use Elif Statemnet for multiple Ticekt Condition
+
+ticket_status="RAC"
+
+if ticket_status=="Confirmed":
+    print("seat allocated sucessfully")
+elif ticket_status=="RAC":
+    print("partial Reservation Available" )
+else:
+    print("ticket is in waiting list ")
+
+#Understanding indention python 
+age=65
+if age>=60:
+   print("Passenger is eligible for Senior Citizenship Dsicount")
+
+#Apply Logical Operators in Railway System 
+age=65
+is_ticket_confirmed=True
+
+if age>=60 and is_ticket_confirmed == True:
+       print("passenge is eligible for senior citizen Benifits ")
+
+#Task6:Build Final Railway Tcket Validation  System 
+
+#Create passenger Payment Details 
+ticket_status="confirmed"
+payment_status="paid"
+
+#Apply Combined condition for logical Operator
+if ticket_status=="confirmed" and payment_status=="paid":
+    print("Ticket status is booked ")
+elif ticket_status=="RAC":
+    print(" partially seat available")
+else:
+    print("Booking Pending")
+
+#Lab5
+#Task1:Using AND operator
+
+passenger_age = 25
+ticket_confirmed=True
+
+if passenger_age>=18 and ticket_confirmed == True:
+    print("passenger Eligible for travel")
+
+#Task2:Using OR Operator
+
+confirmed_seat=False
+rac_seat=True
+
+if confirmed_seat==True or rac_seat==False:
+   print("Reservation Available")
+
+#Task3 Using NoT Operator
+
+ticket_cancelled=False
+
+if not ticket_cancelled:
+    print("Ticket is active")
+
+#Task4 Apply Reservation Rules for senior citizens
+
+passenger_age=65
+payment_completed=True
+
+if passenger_age>=60 and payment_completed==True:
+    print("senior Citizen Reservation Approved ")
+
+#Build Ticket Confirmation System
+
+available_seats=5
+payment_status=True
+
+if available_seats>0 and payment_status==True:
+    print("Ticket Confirmed Sucessfully")
+else:
+    print("Reservation Failed")
+
+
+#Task6:check passenger Eligiblity for Tatkal Booking 
+
+valid_id_proof=True
+booking_time_valid=True
+
+if valid_id_proof==True and booking_time_valid==True:
+       print("Tatkal Booking Is Allowed")
+else:
+        print("Tatkal Booking Is Not Allowed")
+
+#Task7 Build Final Reservation Rule validation Module 
+
+passenger_name="Rahul Sharma"
+passenger_age=30
+available_seats=2
+payment_completed=True
+ticket_cancelled=False
+
+if(
+    passenger_age>=18 and 
+    available_seats>0 and
+    payment_completed and
+    not ticket_cancelled
+):
+    
+    print("=============")
+    print("Indian Railways Reservation ")
+    print("==============")
+    print("passenger Name:",passenger_name)
+    print("Reservation Status:confirmed")
+
+else:
+    print("Reservation Failed")
+
+#lab6:
+
+#Task1: Simulate Bookings Using While Loop
+
+
+total_seats = 5
+
+while total_seats>0:
+    print("Seat Booked Sucessfullly")
+    print("Reamaining Seats:",total_seats-1)
+    total_seats -= 1
+print("All Seats Are Filed ")
+
+#Task6:Use For Loop and Range() to Check Seat Numbers
+
+print("Available Seat Numbers:")
+
+for Seat in range(1,11):
+    print("Seat Number",Seat)
+
+#Task 3: Stop Booking When Seats Become Full
+
+total_seats = 5
+
+for booking in range(1,10):
+
+    if booking > total_seats:
+        print("No seats Available")
+        break
+
+    if booking ==3:
+        print("Checking Special Reservation")   #skip 3 again took next 4th itearation then it execute print statemnet 
+        continue
+    pass
+
+    print("seat",booking,"Booked Sucessfully")
+    
+print("------Lab7------")
+
+
+#Task 1: Manipulate Ticket Information Using String Methods
+
+passenger_name =  "Rahul Sharma"
+train_name="rajdhani express"
+
+print("original Passenger Name:",passenger_name )
+
+print("Uppercase Name:",passenger_name.upper())
+
+print("formatted Name:",passenger_name.strip().title())    #confusion 
+
+print("Train Name:",train_name.upper())
+
+updated_train =train_name.replace("rajdhani", "vande bharat")
+print("updated_train:",updated_train)
+
+
+#Task 2: Format Ticket Details Using String Formatting
+passenger_name="priya Patel"
+train_number=12951
+seat_number="B6-70"
+fare=1250
+
+print(f"passenger Name:{passenger_name}")
+print(f"Train Number:{train_number}")
+print(f"Seat Number:{seat_number}")
+print(f"Ticket_ Fare:{fare}")
+
+
+#Task 3: Extract Ticket Data Using String Slicing
+
+ticket_id = "WRB24567"
+
+zone = ticket_id[0:2]
+
+coach = ticket_id[2:4]
+
+ticket_number = ticket_id[4:]
+
+print("Ticket ID:", ticket_id)
+
+print("Railway Zone:", zone)
+
+print("Coach Number:", coach)
+
+print("Ticket Number:", ticket_number)
+
+print("----Lab8-----")
+
+passengers=["Rahul Sharma","Priya Patel","Amit Verma"]
+
+print("passenger Reservation List:")
+print(passengers)
+
+print("\nFirst Passenger:",passengers[0])
+
+print("\nSecond Passenger:",passengers[1])
+
+print("\nThird Passenger:",passengers[2])
+
+
+#Task 2: Perform List Operations
+
+passengers = ["Rahul Sharma","Priya Patel","Amit Verma"]
+
+print(passengers)
+
+#Using append 
+
+passengers.append("Snehal joshi")
+print(passengers)
+
+ #Using Remove 
+
+passengers.remove("Amit Verma")
+print(passengers)
+
+ #Using Insert 
+
+passengers.insert(1,"Rohan mehta")
+print(passengers)
+
+#Using pop 
+
+removed_passenger = passengers.pop(2)
+print(passengers)
+
+
+#Display updated List 
+
+print("\nUpdated reservation List:")
+print(passengers)
+
+
+print("---lab9----")
+
+train={
+    "Train_Number":12951,
+    "Train_Name":"Mumbai Rajdhani Express",
+    "source":"Mumbai",
+    "Destination":"Delhi",
+    "Available_seats":120
+}
+
+# print("Train_Information:",train)
+
+
+print("\nTrain Number:",train["Train_Number"])           
+print("Train Name:",train["Train_Name"])
+print("Source Station:",train["source"])
+print("Destination Station:",train["Destination"])
+print("Available Seats:",train["Available_seats"])
+
+
+#Task 2: Access and Update Values
+
+train={
+    "Train_Number":12951,
+    "Train_Name":"Mumbai Rajdhani Express",
+    "Available_Seats":120
+}
+
+print(train)
+
+
+print("Available Seats:", train["Available_Seats"])
+
+train["Available_Seats"] = 95
+print(train)
+
+train.update({"platform":4})
+print(train)
+
+train.pop("platform")
+print(train)
+
+print("\nUpdated Train Record:")
+print(train)
+
+print("----Lab10----")
+
+seats = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+even_seats = [seat for seat in seats if seat % 2 == 0]
+
+print("Available Seats:")
+print(seats)
+
+print("\nEven Numbered Seats:")
+print(even_seats)
+
+trains = {
+    "Rajdhani": 120,
+    "Duronto": 95,
+    "Garib Rath": 40,
+    "Shatabdi": 60
+}
+
+# Dictionary comprehension
+available_trains = {
+    train: seats
+    for train, seats in trains.items()
+    if seats > 50
+}
+
+# Display result
+print("Trains With More Than 50 Seats:")
+print(available_trains)
+
+print("----Lab11----")
+
+#Task1-create basic Welcome function 
+
+def welcome_message():               #define Function 
+    print("=================")
+    print("Indian Railways Reservation")
+    print("=================")
+    print("Welcome to Railway Rservation System ")
+
+welcome_message()                    #call the function
+
+#Task2-Create passenger Booking function 
+
+def book_ticket(Passenger_name,train_name):    #define booking Function with arguments
+    print("Passenger_Name:",Passenger_name)
+    print("Train_Name:",train_name)
+    print("Reservation_status : Confirmed")
+
+book_ticket( "Rahul Sharma", "Rajdhani Express")   #call the booking function 
+
+#Task_3 Create Fare  calculation Function 
+def calculate_fare(ticket_price,passengers):      #define fare calculation function 
+    total_amount = ticket_price*passengers
+    return total_amount
+
+final_fare=calculate_fare(2450,2)   
+print("final_fare:",final_fare)                  #call the function 
+
+#Task_4 Create Passenger Verification Function
+
+def verify_passenger (age):
+         if age>=18:
+            return "Eligible for reservation"
+         else:
+             return "Not Eligible"
+
+result = verify_passenger(25)
+print(result)
+
+#Task-5 Build Ticket Generation Function 
+ 
+def generate_ticket(passenger_name,train_name,seat_number):     #create ticket generation function
+   print("===================================")
+   print(" Railway Reservation Ticket ")
+   print("===================================")
+   print("Passenger Name :", passenger_name)
+   print("Train Name :", train_name)
+   print("Seat Number :", seat_number)
+
+generate_ticket("priya singh","shatabdi Express","B2-21")
+
+#task6-Build Final Booking Function
+
+def final_booking_system():               #create final booking function 
+
+   passenger_name = "Rahul Sharma"
+   train_name = "Rajdhani Express"
+   seat_number = "A1-12"
+   ticket_price = 2450
+
+   print("===================================")
+   print(" Indian Railways Reservation ")
+   print("===================================")
+   print("Passenger Name :", passenger_name)
+   print("Train Name :", train_name)
+   print("Seat Number :", seat_number)
+   print("Ticket Price :", ticket_price)
+   print("Reservation Confirmed")
+
+   final_booking_system()                 #call the function 
