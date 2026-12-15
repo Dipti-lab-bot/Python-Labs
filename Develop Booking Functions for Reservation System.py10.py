@@ -533,3 +533,59 @@ def final_booking_system():               #create final booking function
    print("Reservation Confirmed")
 
    final_booking_system()                 #call the function 
+
+
+print("Lab 12 ")
+
+#Task 1: Create Function Using Default Arguments
+def Reservation_Status(passenger_name,ticket_status="Confirmed"):  #define reservation function 
+    print("Passenger Name:",passenger_name)
+    print("Ticket_Status:",ticket_status)
+
+Reservation_Status("Rina Roy")                    #calling Function 
+Reservation_Status("Gita Prem","Waiting")
+
+#Task 2: Use *args (Variable Length Arguments)
+def passenger_booking(*passengers):
+    print("passenger List:")
+    for name in passengers:
+        print("passenger:",name)  #function to handle multiple passenger names
+
+passenger_booking(
+    "kiya Sharma",
+    "Rina Roy",
+    "Aditi Barve"
+    )
+
+#Task 3: Use **kwargs (Keyword Variable Arguments)
+def ticket_details(**details): 
+    print("Ticket Information:")
+    for key,value in details.items():
+        print(key,":",value)       # function to store passenger ticket details dynamically
+
+ticket_details(
+    passenger_name="Rahul Sharma",
+    train_name="Rajdhani Express",   #call the function
+    Seat_Number="B1-21",
+    fare=2500,
+    status="confirmed")
+
+#Task 4: Create Recursive Seat Countdown Function
+def seat_countdown(seats):
+   if seats == 0:
+       print("All Seats Booked")     #Define recursive Function
+       return
+   print("Remaining Seats :", seats)
+   seat_countdown(seats - 1)
+
+   seat_countdown(5)   #Call the recursive function
+
+   #Task 5: Create Recursive Passenger Verification Function
+   def verify_passenger(passenger_number):       # recursive Verification
+      if passenger_number == 0:
+       print("Verification Completed")
+       return
+      print("Verifying Passenger :", passenger_number)
+      verify_passenger(passenger_number - 1)
+
+   verify_passenger(3)   #Call the function
