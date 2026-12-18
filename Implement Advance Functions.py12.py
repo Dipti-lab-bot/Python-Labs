@@ -602,3 +602,75 @@ def final_booking(
    print("Train Name :", train_name)
    for seat in seat_numbers:
        print("Allocated Seat :", seat)
+
+print("------Lab13------")
+
+#Task 1: Create Lambda Function for Fare Discount
+
+discount_fare = lambda fare: fare - 200
+
+print("Discounted Fare:",discount_fare(2500))
+
+#Task 2: Apply map() Function for Fare Calculation
+
+ticket_fares = [2500, 800, 3200, 600]
+
+updated_fares=list(map(lambda fare:fare+100,ticket_fares))
+
+print(updated_fares)
+
+#Task 3: Apply filter() Function for confirmed tickets
+
+#Create reservation status list.
+
+reservation_status = [
+   "Confirmed",
+   "Waiting",
+   "Confirmed",
+   "RAC"]
+
+#Apply filter() function
+Confirmed_Tickets=list(filter(lambda status:status=="Confirmed",reservation_status))
+
+print(Confirmed_Tickets)
+
+#Task 4: Combine Passenger and Seat Data Using zip()
+
+passengers = [
+   "Rahul Sharma",
+   "Priya Singh",
+   "Amit Verma"]
+
+seats = [
+   "B1-21",
+   "B1-22",
+   "B1-23"]
+
+#Task2:Apply zip function
+reservation_data =list(zip(passengers,seats))
+
+print(reservation_data)
+
+#Task 5: Apply enumerate() Function
+
+passenger_list = [
+   "Rahul Sharma",
+   "Priya Singh",
+   "Amit Verma"]
+
+for index,passenger in enumerate(passenger_list):
+    print(index,passenger)
+
+#Task 6: Process Data Using map() and filter()
+
+#Create fare list
+
+ticket_fares = [2500, 800, 3200, 600]
+
+#Filter valid fares
+
+valid_fares=list(filter(lambda fare:fare>1000,ticket_fares))
+
+
+#Apply fare update
+final_fares=list(map(lambda fare:fare+100,valid_fares))
