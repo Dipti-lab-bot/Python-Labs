@@ -699,3 +699,78 @@ for index, data in enumerate(reservation_data):
    print("Seat :", seat)
    print("Final Fare :", final_fare)
    print("-----------------------------------")
+
+
+print("-------Lab14--------")
+
+#Task 1: Create Class and Object
+
+#1.Create a class
+
+class Train:
+
+   train_name = "Rajdhani Express"
+   source_station = "Mumbai"
+   destination_station = "Delhi"
+
+
+#Task 1: Create Class and Object
+
+#Create a class
+
+class Train:
+ 
+   train_name = "Rajdhani Express"
+   source_station = "Mumbai"
+   destination_station = "Delhi"
+
+#Create an Object for Class
+
+train1=Train()
+
+#3.Display Details 
+print("Train Name :", train1.train_name)
+print("Source Station :", train1.source_station)
+print("Destination Station :", train1.destination_station)
+
+#Task 2: Add Attributes and Methods
+
+class Passenger:
+
+    passenger_name = "Rahul Sharma"
+    seat_number = "B1-21"
+
+    def display_ticket(self):
+
+        print( self.passenger_name,"Passenger Name :",)
+        print( self.seat_number,"Seat Number :", )
+        print("Reservation Confirmed")
+
+#Create Object for Class
+passenger1 = Passenger()
+
+#Call Class Method
+passenger1.display_ticket()
+
+#Task 3: Handle Multiple Reservation Using Object
+
+#Create Reservation class
+class Reservation:
+
+   train_name = "Shatabdi Express"
+
+   def reservation_status(self):
+     print("Reservation Confirmed")
+
+#2.Create multiple reservation objects
+ticket1 = Reservation()
+ticket2 = Reservation()
+
+#3.Access object details
+print(ticket1.train_name)
+ticket1.reservation_status()
+
+print(ticket2.train_name)
+ticket2.reservation_status()
+
+
