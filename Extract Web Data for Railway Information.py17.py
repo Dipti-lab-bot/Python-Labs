@@ -1367,3 +1367,259 @@ print("\nCSV file created successfully.")
 # =====================================================
 
 print("\nRailway Data Scraping Completed Successfully!")
+
+
+print("-----Lab18---------")
+
+
+import re
+
+
+# =====================================================
+# TASK 1: CREATE RAILWAY RESERVATION SYSTEM CLASS
+# =====================================================
+
+class RailwayReservationSystem:
+
+    def __init__(self):
+
+        self.train_name = "Rajdhani Express"
+        self.available_seats = 5
+        self.passengers = []
+        self.allocated_seats = []
+
+
+    # =================================================
+    # TASK 2: IMPLEMENT PASSENGER BOOKING MODULE
+    # =================================================
+
+    def book_ticket(self, name, pnr, seat, fare):
+
+        # Check PNR and Seat Validation
+        if not self.validate_ticket(pnr, seat):
+            print("Invalid PNR or Seat Number!")
+            return
+
+        # Check Duplicate PNR
+        for passenger in self.passengers:
+
+            if passenger["pnr"] == pnr:
+                print("PNR already exists!")
+                return
+
+        # Check Duplicate Seat
+        if seat in self.allocated_seats:
+            print("Seat already booked!")
+            return
+
+        # Check Seat Availability
+        if self.available_seats <= 0:
+            print("No Seats Available!")
+            return
+
+        # Create Passenger Record
+        passenger = {
+
+            "name": name,
+            "pnr": pnr,
+            "seat": seat,
+            "fare": fare
+
+        }
+
+        self.passengers.append(passenger)
+
+        self.allocated_seats.append(seat)
+
+        self.available_seats -= 1
+
+        print("Ticket Booked Successfully!")
+
+
+    # =================================================
+    # TASK 3: IMPLEMENT TICKET VALIDATION MODULE
+    # =================================================
+
+    def validate_ticket(self, pnr, seat):
+
+        pnr_pattern = r'^\d{8}$'
+
+        seat_pattern = r'^[A-Z][0-9]{1,2}$'
+
+        pnr_valid = re.fullmatch(pnr_pattern, pnr)
+
+        seat_valid = re.fullmatch(seat_pattern, seat)
+
+        if pnr_valid and seat_valid:
+
+            return True
+
+        else:
+
+            return False
+
+
+    # =================================================
+    # TASK 4: IMPLEMENT SEAT ALLOCATION SYSTEM
+    # =================================================
+
+    def allocate_seat(self):
+
+        if self.available_seats > 0:
+
+            seat_number = len(self.allocated_seats) + 1
+
+            seat = "A" + str(seat_number)
+
+            self.allocated_seats.append(seat)
+
+            self.available_seats -= 1
+
+            return seat
+
+        else:
+
+            return "No Seats Available"
+
+
+    # =================================================
+    # TASK 5: GENERATE FINAL RESERVATION REPORT
+    # =================================================
+
+    def reservation_report(self):
+
+        print("\n")
+        print("=" * 45)
+
+        print("       RAILWAY RESERVATION REPORT")
+
+        print("=" * 45)
+
+        print("Train Name :", self.train_name)
+
+        for passenger in self.passengers:
+
+            print("-" * 45)
+
+            print("Passenger :", passenger["name"])
+
+            print("PNR       :", passenger["pnr"])
+
+            print("Seat      :", passenger["seat"])
+
+            print("Fare      :", passenger["fare"])
+
+        print("=" * 45)
+
+        print("\nBooking Summary")
+
+        print("-" * 30)
+
+        print(
+            "Total Passengers :",
+            len(self.passengers)
+        )
+
+        print(
+            "Available Seats :",
+            self.available_seats
+        )
+
+        if self.available_seats > 0:
+
+            print("Reservation Status : Open")
+
+        else:
+
+            print("Reservation Status : Full")
+
+
+# =====================================================
+# CREATE OBJECT
+# =====================================================
+
+system = RailwayReservationSystem()
+
+
+# =====================================================
+# TASK 2: ADD PASSENGER BOOKINGS
+# =====================================================
+
+system.book_ticket(
+    "Rahul Sharma",
+    "43821756",
+    "A1",
+    1200
+)
+
+system.book_ticket(
+    "Priya Singh",
+    "67934521",
+    "A2",
+    1200
+)
+
+
+# Display Passenger Records
+
+print("\nPassenger Records")
+
+print(system.passengers)
+
+
+# =====================================================
+# TASK 3: VALIDATE THE TICKETS
+# =====================================================
+
+print("\nTicket Validation")
+
+for passenger in system.passengers:
+
+    result = system.validate_ticket(
+        passenger["pnr"],
+        passenger["seat"]
+    )
+
+    print(
+        passenger["name"],
+        "-",
+        result
+    )
+
+
+# =====================================================
+# TASK 4: CHECK SEAT ALLOCATION
+# =====================================================
+
+print("\nSeat Allocation")
+
+for passenger in system.passengers:
+
+    print(
+        passenger["name"],
+        "-",
+        passenger["seat"]
+    )
+
+
+# Check Available Seats
+
+print(
+    "\nAvailable Seats :",
+    system.available_seats
+)
+
+
+# =====================================================
+# TASK 5: GENERATE FINAL RESERVATION REPORT
+# =====================================================
+
+system.reservation_report()
+
+
+# =====================================================
+# PROGRAM COMPLETED
+# =====================================================
+
+print("\nRailway Reservation System Completed Successfully!")
+
